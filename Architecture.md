@@ -1,5 +1,7 @@
 # Архитектура высокого уровня (High-Level Design)
 
+[← Вернуться к Home](https://github.com/KirillD-p/project/wiki)
+
 ## 1. HLD-диаграмма системы
 
 ![HLD-диаграмма системы Трекер COVID-19](https://github.com/KirillD-p/project/blob/main/docs/hld.png)
