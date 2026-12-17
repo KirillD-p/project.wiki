@@ -1,5 +1,7 @@
 # Структурная декомпозиция проекта (WBS — Work Breakdown Structure)
 
+[← Вернуться к Home](https://github.com/KirillD-p/project/wiki)
+
 ## 1. Основания для декомпозиции
 
 Для декомпозиции работ проекта **«Трекер COVID-19 (COVID-19 Tracker)»** выбрана комбинация двух оснований:
