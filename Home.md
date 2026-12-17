@@ -19,6 +19,8 @@
 9. **[Non-functional-requirements](https://github.com/KirillD-p/project/wiki/Non‐functional‐requirements)** — измеримые нефункциональные требования по 8 категориям качества.
 10. **[Architecture](https://github.com/KirillD-p/project/wiki/Architecture)** — архитектура высокого уровня (HLD-диаграмма PlantUML, исходный скрипт и описание компонентов).
 11. **[WBS (Work Breakdown Structure)](https://github.com/KirillD-p/project/wiki/WBS-(Work-Breakdown-Structure))** — структурная декомпозиция проекта в 3 уровня, связанная с бэклогом задач (Issues).
+12. **[Estimation](https://github.com/KirillD-p/project/wiki/Estimation)** — оценка трудозатрат (Planning Poker, PERT), правило перевода часов в дни, критический путь (CPM) и расписание проекта.
+
 
 
 
