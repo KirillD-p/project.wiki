@@ -1,5 +1,7 @@
 # Бюджет и стоимостной анализ проекта «Трекер COVID-19 (COVID-19 Tracker)»
 
+[← Вернуться к Home](https://github.com/KirillD-p/project/wiki)
+
 ## 1. Документ бюджета и сверка с GitHub Insights
 * **Публичная ссылка на расчёт бюджета (Google Sheets, доступ на чтение):** [Открыть таблицу бюджета проекта «Трекер COVID-19»](https://docs.google.com/spreadsheets/d/1Dfw-vIZcjDHNGLGds8v0283xyG46JbvCqKpFP4p6SP4/edit?gid=393522825#gid=393522825)
 * **График сверки трудозатрат по этапам в GitHub Insights:** [COVID-19 Tracker Board — Insights (Hours by Phase)](https://github.com/users/KirillD-p/projects/2/insights/2)
