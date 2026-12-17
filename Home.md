@@ -13,6 +13,9 @@
 3. **[Evaluation](https://github.com/KirillD-p/project/wiki/Evaluation)** — экспертная оценка идей по весовым критериям, расчёт средних баллов и обоснование выбора победителя.
 4. **[Concept](https://github.com/KirillD-p/project/wiki/Concept)** — концепция проекта по SMART, устав, классификация, ограничения и расчёт экономики (точка безубыточности и NPV).
 5. **[Stakeholders](https://github.com/KirillD-p/project/wiki/Stakeholders)** — реестр заинтересованных сторон и матрица «интерес / влияние».
+6. **[Team](https://github.com/KirillD-p/project/wiki/Team)** — состав команды, RACI-матрица и должностные инструкции участников.
+7. **[Development](https://github.com/KirillD-p/project/wiki/Development)** — обоснование модели жизненного цикла, процесс работы команды (Scrum/Kanban), Definition of Done и правила работы с Kanban-доской.
+
 
 ## Команда и экспертная группа
 * **Руководитель проекта (Эксперт 1):** @KirillD-p
