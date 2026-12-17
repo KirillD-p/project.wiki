@@ -15,6 +15,11 @@
 5. **[Stakeholders](https://github.com/KirillD-p/project/wiki/Stakeholders)** — реестр заинтересованных сторон и матрица «интерес / влияние».
 6. **[Team](https://github.com/KirillD-p/project/wiki/Team)** — состав команды, RACI-матрица и должностные инструкции участников.
 7. **[Development](https://github.com/KirillD-p/project/wiki/Development)** — обоснование модели жизненного цикла, процесс работы команды (Scrum/Kanban), Definition of Done и правила работы с Kanban-доской.
+8. **[Requirements](https://github.com/KirillD-p/project/wiki/Requirements)** — функциональные требования, ссылки на страницы ключевых функций и 12 пользовательских сценариев (Use Cases).
+9. **[Non-functional-requirements](https://github.com/KirillD-p/project/wiki/Non‐functional‐requirements)** — измеримые нефункциональные требования по 8 категориям качества.
+10. **[Architecture](https://github.com/KirillD-p/project/wiki/Architecture)** — архитектура высокого уровня (HLD-диаграмма PlantUML, исходный скрипт и описание компонентов).
+11. **[WBS (Work Breakdown Structure)](https://github.com/KirillD-p/project/wiki/WBS-(Work-Breakdown-Structure))** — структурная декомпозиция проекта в 3 уровня, связанная с бэклогом задач (Issues).
+
 
 
 ## Команда и экспертная группа
