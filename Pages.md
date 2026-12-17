@@ -5,7 +5,7 @@
 ## 1. Публичный сайт документации и статус деплоя
 * **Публичная ссылка на сайт документации:** [Открыть сайт документации «Трекер COVID-19»](https://kirilld-p.github.io/project/)
 * **Конфигурация CI/CD workflow:** [.github/workflows/pages.yml](https://github.com/KirillD-p/project/blob/main/.github/workflows/pages.yml)
-* **Пример зелёного прогона в GitHub Actions:** [Deploy docs to GitHub Pages (Actions)](https://github.com/KirillD-p/project/actions/runs/50172094757)
+* **Пример прогона в GitHub Actions:** [Deploy docs to GitHub Pages (Actions)](https://github.com/KirillD-p/project/actions/runs/50179779324)
 
 ---
 
