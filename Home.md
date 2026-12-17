@@ -21,6 +21,8 @@
 11. **[WBS (Work Breakdown Structure)](https://github.com/KirillD-p/project/wiki/WBS-(Work-Breakdown-Structure))** — структурная декомпозиция проекта в 3 уровня, связанная с бэклогом задач (Issues).
 12. **[Estimation](https://github.com/KirillD-p/project/wiki/Estimation)** — оценка трудозатрат (Planning Poker, PERT), правило перевода часов в дни, критический путь (CPM) и расписание проекта.
 13. **[Budget](https://github.com/KirillD-p/project/wiki/Budget)** — бюджет проекта «снизу-вверх» (Google Sheets), распределение по этапам, ДДС и анализ освоенного объёма (EVM).
+14. **[Pages](https://github.com/KirillD-p/project/wiki/Pages)** — публикация пользовательской документации через GitHub Actions на GitHub Pages и структура раздела `docs/`.
+
 
 
 
